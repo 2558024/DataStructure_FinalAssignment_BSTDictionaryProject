@@ -6,8 +6,24 @@ class Dictionary : public BinSrchTree
 public:
 	void printAllWords() {
 		printf("    >> 나의 단어장:\n");
-		if (!isEmpty())
+		if (!isEmpty()) {
 			inorder(root);
+		}
+		else { printf("저장된 단어가 없습니다."); }
+	}
+
+	void printMemorizedWords(bool isMemo) {
+		if (isMemo == true) { printf("    >> 암기한 단어:\n"); }
+		else { printf("    >> 암기하지 않은 단어:\n"); }
+
+		if (!isEmpty()) {
+			inorder(root, isMemo);
+			printIsCheckMemo(isMemo);
+		}
+		else {
+			if (isMemo) { printf("암기한 단어가 없습니다"); }
+			else { printf("미암기 단어가 없습니다"); }
+		}
 	}
 
 	void searchWord(char* word) {

@@ -6,8 +6,8 @@ protected:
 	BinaryNode* left;
 	BinaryNode* right;
 public:
-	BinaryNode(const char* w = "", const char* m = "")
-		: Record(w, m), left(NULL), right(NULL) {
+	BinaryNode(const char* w = "", const char* m = "", bool memo = NULL)
+		: Record(w, m, memo), left(NULL), right(NULL) {
 	}
 	void		setLeft(BinaryNode* l) { left = l; }
 	void		setRight(BinaryNode* r) { right = r; }
