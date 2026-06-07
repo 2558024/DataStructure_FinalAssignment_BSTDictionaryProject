@@ -83,7 +83,7 @@ void main()
 			tree.searchMeaning(word);
 			break;
 		default:
-			printf("잘못된 값이 입력되었습니다. 다시 입력해주세요.\n");
+			if (command != 'q') { printf("잘못된 값이 입력되었습니다. 다시 입력해주세요.\n"); }
 		}
 		printf("\n");
 	} while (command != 'q');
